@@ -8,5 +8,10 @@
     "erreur": "Erreur Meta (400) : Only photo or video can be accepted as media type.",
     "statut": "echec",
     "tentatives": 3
+  },
+  "P002|facebook": {
+    "date": "2026-11-29 13:43 UTC",
+    "numero": "1280939348428686_122126926605403775",
+    "statut": "publie"
   }
 }
