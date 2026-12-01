@@ -23,5 +23,10 @@
     "date": "2026-11-29 15:08 UTC",
     "numero": "17928208464449725",
     "statut": "publie"
+  },
+  "P005|instagram": {
+    "erreur": "Erreur Meta (400) : Only photo or video can be accepted as media type.",
+    "statut": "echec",
+    "tentatives": 1
   }
 }
