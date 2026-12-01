@@ -27,6 +27,6 @@
   "P005|instagram": {
     "erreur": "Erreur Meta (400) : Only photo or video can be accepted as media type.",
     "statut": "echec",
-    "tentatives": 2
+    "tentatives": 3
   }
 }
